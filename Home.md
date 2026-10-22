@@ -40,3 +40,20 @@ Attackers can embed a script in a web form field
 
 #Cookies 
 Small files stored to maintain data like settings, session utilization, and authentication.
+
+
+
+10/22/2026 NMap
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-eb67e3a2-7fff-f7cd-938e-55daf787eb96"><div dir="ltr" style="margin-left:0pt;" align="left">
+-sV | Version detection
+-- | --
+-T4 | Aggressive
+-O | Operating System Detection
+-F | Fast Scan -
+
+</div></b><!--EndFragment-->
+</body>
+</html>
